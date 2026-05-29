@@ -1,0 +1,8 @@
+[
+  {"source": "user", "target": "coordinator-agent", "type": "call", "timestamp": "2024-05-29T10:00:00Z"},
+  {"source": "coordinator-agent", "target": "search-tool", "type": "call", "timestamp": "2024-05-29T10:00:01Z"},
+  {"source": "search-tool", "target": "coordinator-agent", "type": "response", "timestamp": "2024-05-29T10:00:05Z"},
+  {"source": "coordinator-agent", "target": "writer-agent", "type": "call", "timestamp": "2024-05-29T10:00:06Z"},
+  {"source": "writer-agent", "target": "coordinator-agent", "type": "response", "timestamp": "2024-05-29T10:00:10Z"},
+  {"source": "coordinator-agent", "target": "user", "type": "response", "timestamp": "2024-05-29T10:00:11Z"}
+]
